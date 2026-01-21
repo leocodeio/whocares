@@ -1,5 +1,13 @@
-# whocares
-whatever can be ever
+# Todo App
 
+A simple and efficient application to manage your daily tasks.
 
-elon musk is a good man
+## Features
+
+- Add, edit, and delete tasks
+- Mark tasks as completed
+- Filter tasks by status
+
+## Getting Started
+
+(Instructions to be added)
